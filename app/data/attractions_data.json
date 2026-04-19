@@ -1,0 +1,102 @@
+[
+  {
+    "id": "attr_001",
+    "name": "Historic Downtown",
+    "category": "historic_sites",
+    "description": "Charming historic district with shops, restaurants, and preserved architecture from the 1800s",
+    "distance": "1 mile",
+    "address": "123 Main Street",
+    "opening_hours": "Open daily, 9:00 AM - 9:00 PM",
+    "admission": "Free"
+  },
+  {
+    "id": "attr_002",
+    "name": "City Museum",
+    "category": "museums",
+    "description": "Local history and art museum featuring exhibits on regional culture and contemporary art",
+    "distance": "2 miles",
+    "address": "456 Museum Lane",
+    "opening_hours": "Tuesday-Sunday, 10:00 AM - 5:00 PM",
+    "admission": "Adults: $10, Children: $5, Seniors: $7"
+  },
+  {
+    "id": "attr_003",
+    "name": "Riverside Park",
+    "category": "parks",
+    "description": "Beautiful park with walking trails, picnic areas, and scenic river views",
+    "distance": "0.5 miles",
+    "address": "789 Riverside Drive",
+    "opening_hours": "Open daily, 6:00 AM - 10:00 PM",
+    "admission": "Free"
+  },
+  {
+    "id": "attr_004",
+    "name": "Mountain View Trail",
+    "category": "parks",
+    "description": "Scenic hiking trail with mountain vistas and wildlife viewing opportunities",
+    "distance": "0.5 miles",
+    "address": "Trailhead at Park Entrance",
+    "opening_hours": "Open daily, sunrise to sunset",
+    "admission": "Free"
+  },
+  {
+    "id": "attr_005",
+    "name": "The Grand Bistro",
+    "category": "restaurants",
+    "description": "Upscale French restaurant with fine dining and extensive wine selection",
+    "distance": "0.8 miles",
+    "address": "321 Culinary Avenue",
+    "opening_hours": "Monday-Saturday, 5:00 PM - 11:00 PM",
+    "admission": "Reservations recommended"
+  },
+  {
+    "id": "attr_006",
+    "name": "Local Market Square",
+    "category": "restaurants",
+    "description": "Food market with diverse cuisine options, food trucks, and local vendors",
+    "distance": "1.2 miles",
+    "address": "555 Market Street",
+    "opening_hours": "Daily, 11:00 AM - 9:00 PM",
+    "admission": "Free entry, pay per vendor"
+  },
+  {
+    "id": "attr_007",
+    "name": "Jazz Club Downtown",
+    "category": "entertainment",
+    "description": "Live jazz performances nightly with cocktails and intimate atmosphere",
+    "distance": "1.1 miles",
+    "address": "777 Music Boulevard",
+    "opening_hours": "Wednesday-Sunday, 7:00 PM - 2:00 AM",
+    "admission": "Cover charge: $15-25 depending on performer"
+  },
+  {
+    "id": "attr_008",
+    "name": "Cinema Complex",
+    "category": "entertainment",
+    "description": "Modern multiplex cinema with IMAX screens and luxury seating",
+    "distance": "1.5 miles",
+    "address": "888 Entertainment Plaza",
+    "opening_hours": "Daily, 10:00 AM - 11:00 PM",
+    "admission": "Tickets: $12-18"
+  },
+  {
+    "id": "attr_009",
+    "name": "Victorian Mansion Tour",
+    "category": "historic_sites",
+    "description": "Guided tours of a beautifully preserved Victorian-era mansion with period furnishings",
+    "distance": "1.8 miles",
+    "address": "999 Heritage Lane",
+    "opening_hours": "Thursday-Sunday, 10:00 AM - 4:00 PM",
+    "admission": "Adults: $12, Children: $6"
+  },
+  {
+    "id": "attr_010",
+    "name": "Art Gallery District",
+    "category": "museums",
+    "description": "Collection of contemporary art galleries showcasing local and international artists",
+    "distance": "1.3 miles",
+    "address": "200 Art Street",
+    "opening_hours": "Tuesday-Saturday, 11:00 AM - 6:00 PM",
+    "admission": "Free, special exhibitions may have fees"
+  }
+]

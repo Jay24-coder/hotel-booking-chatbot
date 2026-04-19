@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookEase – Hotel Booking</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: linear-gradient(160deg, #e8f5e9, #c8e6c9);
+      overflow: hidden;
+      color: #1b5e20;
+    }
+
+    /* ---------- MAIN WRAPPER ---------- */
+    .canvas {
+      height: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.25rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* ---------- HEADER ---------- */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #b89b2d;   /* ← CHANGE COLOR HERE */
+    }
+
+    .logo-text span {
+      font-weight: 400;
+      color: #6b6f73;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.2rem, 3.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin: 0;
+    }
+
+    .hero-text p {
+      margin-top: 1rem;
+      font-size: 1.05rem;
+      color: #388e3c;
+      max-width: 32rem;
+    }
+
+    .hero-text .hint {
+      margin-top: 1.25rem;
+      font-size: 0.9rem;
+      opacity: 0.75;
+    }
+
+    /* ---------- IMAGE COLLAGE ---------- */
+    .image-collage {
+      position: relative;
+      height: 100%;
+      min-height: 360px;
+    }
+
+    .image {
+      position: absolute;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+      background: #fff;
+    }
+
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-1 {
+      top: 0;
+      left: 0;
+      width: 65%;
+      height: 60%;
+      z-index: 3;
+    }
+
+    .img-2 {
+      bottom: 0;
+      left: 10%;
+      width: 45%;
+      height: 45%;
+      z-index: 2;
+    }
+
+    .img-3 {
+      top: 15%;
+      right: 0;
+      width: 45%;
+      height: 55%;
+      z-index: 1;
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+
+    /* ---------- RESPONSIVE SAFETY ---------- */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .image-collage {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="canvas">
+
+    <!-- HEADER -->
+    <header class="header">
+      <img
+        src="assets/ChatGPT Image Feb 5, 2026, 11_45_18 AM.png"
+        alt="Brand logo"
+        class="logo-img"
+      />
+      <div class="logo-text">
+        BookEase <span>Hotel Booking</span>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero">
+      <div class="hero-text">
+        <h1>
+          Book hotels.<br />
+          Manage stays.<br />
+          Just ask.<br />
+          Ease.
+        </h1>
+
+        <p>
+          Your AI-powered hotel assistant for bookings, cancellations,
+          and stay details — all through natural conversation.
+        </p>
+
+        <div class="hint">
+          💬 Try asking: <strong>“Can I book a room?”</strong>
+        </div>
+      </div>
+
+      <div class="image-collage">
+        <div class="image img-1">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80" alt="Hotel lobby">
+        </div>
+        <div class="image img-2">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700&q=80" alt="Hotel room">
+        </div>
+        <div class="image img-3">
+          <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=700&q=80" alt="Hotel exterior">
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      © BookEase — Chat-enabled hotel booking demo
+    </footer>
+
+  </div>
+
+  <!-- Chainlit Copilot -->
+  <script src="http://localhost:8000/copilot/index.js"></script>
+  <script>
+    window.mountChainlitWidget({
+      chainlitServer: "http://localhost:8000",
+      theme: "dark",
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "1": [
+    {
+      "room_type_id": 101,
+      "room_type": "Standard",
+      "room_details": "City View Room",
+      "price_per_night": 15000,
+      "bed_type": "1 queen bed",
+      "amenities": ["WiFi", "TV", "AC"],
+      "description": "Comfortable standard room with city view"
+    },
+    {
+      "room_type_id": 102,
+      "room_type": "Deluxe",
+      "room_details": "Ocean Front View Room",
+      "price_per_night": 22500,
+      "bed_type": "1 large double bed",
+      "amenities": ["WiFi", "TV", "AC", "Ocean View", "Balcony"],
+      "description": "Spacious deluxe room with direct ocean front view"
+    },
+    {
+      "room_type_id": 103,
+      "room_type": "Suite",
+      "room_details": "Penthouse Ocean View Suite",
+      "price_per_night": 35000,
+      "bed_type": "1 king bed + sofa bed",
+      "amenities": ["WiFi", "TV", "AC", "Ocean View", "Balcony", "Mini Bar", "Jacuzzi"],
+      "description": "Luxurious penthouse suite with panoramic ocean view"
+    }
+  ],
+  "2": [
+    {
+      "room_type_id": 201,
+      "room_type": "Standard",
+      "room_details": "Garden View Room",
+      "price_per_night": 10000,
+      "bed_type": "1 large double bed",
+      "amenities": ["WiFi", "TV", "AC"],
+      "description": "Standard room with garden view"
+    },
+    {
+      "room_type_id": 202,
+      "room_type": "Deluxe",
+      "room_details": "Ocean Front View Room",
+      "price_per_night": 15000,
+      "bed_type": "1 king bed",
+      "amenities": ["WiFi", "TV", "AC", "Ocean View", "Balcony", "Mini Bar"],
+      "description": "Deluxe room with direct ocean front view"
+    },
+    {
+      "room_type_id": 203,
+      "room_type": "Family Suite",
+      "room_details": "Panoramic Ocean View Suite",
+      "price_per_night": 25000,
+      "bed_type": "1 king bed + 2 single beds",
+      "amenities": ["WiFi", "TV", "AC", "Ocean View", "Balcony", "Kitchenette"],
+      "description": "Spacious family suite with panoramic ocean view"
+    }
+  ]
+}

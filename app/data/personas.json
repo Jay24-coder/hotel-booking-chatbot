@@ -1,0 +1,43 @@
+{
+  "default_thread_id": "1122",
+  "personas": {
+    "1122": [
+      {
+        "booking_id": "BK277034",
+        "name": "Mohan Sharma",
+        "phone": "+91 9876549987",
+        "hotel_name": "Novotel Bahrain Al Dana Resort",
+        "room_type": "Suite",
+        "room_details": "Penthouse Ocean View Suite",
+        "bed_type": "1 king bed + sofa bed",
+        "check_in": "2026-02-20",
+        "check_out": "2026-02-25",
+        "price": "INR 175,000",
+        "status": "confirmed",
+        "num_adults": 2,
+        "num_children": 1,
+        "payment_policy": "Pay the property before arrival",
+        "breakfast_included": true
+      }
+    ],
+    "2233": [
+      {
+        "booking_id": "BK760535",
+        "name": "Pranav Singh",
+        "phone": "+91 9876543210",
+        "hotel_name": "Seaside Inn",
+        "room_type": "Family Suite",
+        "room_details": "Panoramic Ocean View Suite",
+        "bed_type": "1 king bed + 2 single beds",
+        "check_in": "2025-02-28",
+        "check_out": "2025-03-05",
+        "price": "INR 125,000",
+        "status": "confirmed",
+        "num_adults": 2,
+        "num_children": 0,
+        "payment_policy": "Pay the property before arrival",
+        "breakfast_included": true
+      }
+    ]
+  }
+}

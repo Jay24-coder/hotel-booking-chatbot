@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hotel-booking-chatbot"
+version = "0.1.0"
+description = "Chainlit hotel booking assistant with LangGraph, OpenAI, Whisper voice input, PostgreSQL checkpoints, and Langfuse tracing."
+readme = "README.md"
+requires-python = ">=3.13"
+keywords = ["chainlit", "langgraph", "langchain", "hotel-booking", "openai", "whisper"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Web Environment",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "chainlit>=2.9.6",
+    "fastapi>=0.128.0",
+    "uvicorn[standard]>=0.40.0",
+    "langchain>=1.2.2",
+    "langchain-core>=1.2.6",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.5",
+    "langgraph-checkpoint-postgres>=3.0.2",
+    "langfuse>=3.11.2",
+    "openai>=2.14.0",
+    "openai-whisper>=20250625",
+    "numpy>=1.26.0",
+    "librosa>=0.10.0",
+    "loguru>=0.7.3",
+    "python-dotenv>=1.2.1",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+    "PyYAML>=6.0.3",
+    "mysql-connector-python>=9.5.0",
+    "psycopg[binary,pool]>=3.3.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.urls]
+Repository = "https://gitlab.focalworks.in/focalworks/labs/poc-projects/poc-focalverse/hotel-booking-chatbot.git"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["app/tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

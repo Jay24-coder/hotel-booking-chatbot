@@ -1,0 +1,38 @@
+[
+  {
+    "booking_id": "BK001234",
+    "hotel_name": "Novotel Bahrain Al Dana Resort Hotel",
+    "address": "123 Main Street, New York, NY 10001",
+    "check_in_date": "2024-03-15",
+    "check_out_date": "2024-03-18",
+    "guest_name": "John Doe",
+    "guest_email": "john.doe@example.com",
+    "room_type": "Deluxe King Room",
+    "number_of_guests": 2,
+    "number_of_rooms": 1,
+    "total_price": 450.00,
+    "currency": "USD",
+    "status": "confirmed",
+    "booking_date": "2024-02-20",
+    "amenities": ["WiFi", "Breakfast", "Gym", "Pool"],
+    "special_requests": "Late check-in requested"
+  },
+  {
+    "booking_id": "BK005678",
+    "hotel_name": "Oceanview Resort",
+    "address": "456 Beach Boulevard, Miami, FL 33139",
+    "check_in_date": "2024-04-10",
+    "check_out_date": "2024-04-15",
+    "guest_name": "Jane Smith",
+    "guest_email": "jane.smith@example.com",
+    "room_type": "Ocean View Suite",
+    "number_of_guests": 3,
+    "number_of_rooms": 1,
+    "total_price": 1200.00,
+    "currency": "USD",
+    "status": "confirmed",
+    "booking_date": "2024-03-01",
+    "amenities": ["WiFi", "Breakfast", "Spa", "Pool", "Beach Access"],
+    "special_requests": "High floor preferred"
+  }
+]

@@ -1,0 +1,14 @@
+# Data
+audio_files/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# Cache
+__pycache__/
+
+# Virtual environment
+.venv/

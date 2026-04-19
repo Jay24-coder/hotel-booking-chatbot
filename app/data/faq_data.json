@@ -1,0 +1,74 @@
+[
+  {
+    "id": "faq_001",
+    "question": "What are your check-in and check-out times?",
+    "answer": "Check-in: 3:00 PM. Check-out: 11:00 AM. Early check-in and late check-out available upon request.",
+    "category": "check_in_out_times"
+  },
+  {
+    "id": "faq_002",
+    "question": "What's the Wi-Fi password?",
+    "answer": "Network: 'HotelGuest'. Password: your room number + last 4 digits of booking confirmation. Available at front desk if needed.",
+    "category": "wifi_password"
+  },
+  {
+    "id": "faq_003",
+    "question": "Can I get an extra pillow/blanket?",
+    "answer": "Yes! Call the front desk or use the in-room service phone. Free of charge.",
+    "category": "extra_bedding"
+  },
+  {
+    "id": "faq_004",
+    "question": "What are the pool hours?",
+    "answer": "Pool hours: 6:00 AM to 10:00 PM daily. Towels available poolside.",
+    "category": "pool_hours"
+  },
+  {
+    "id": "faq_005",
+    "question": "How do I get to the nearest shopping mall?",
+    "answer": "Nearest mall: 2 miles away. Options: taxi (10 min), complimentary hourly shuttle, or ride-sharing. Front desk can help arrange.",
+    "category": "shopping_directions"
+  },
+  {
+    "id": "faq_006",
+    "question": "Do you have a gym, and what are its hours?",
+    "answer": "Yes, 24/7 fitness center with cardio equipment, free weights, and yoga mats. Room key required. Towels and water provided.",
+    "category": "gym_hours"
+  },
+  {
+    "id": "faq_007",
+    "question": "Can I book a taxi to the airport?",
+    "answer": "Yes! Contact front desk at least 2 hours before departure. Taxi and private car services available.",
+    "category": "airport_taxi"
+  },
+  {
+    "id": "faq_008",
+    "question": "What's the daily breakfast menu?",
+    "answer": "Breakfast buffet: 6:30 AM - 10:30 AM daily. Includes eggs, bacon, fruits, pastries, cereals, yogurt, and beverages. Dietary accommodations available with advance notice.",
+    "category": "breakfast_menu"
+  },
+  {
+    "id": "faq_009",
+    "question": "What local attractions are nearby?",
+    "answer": "Nearby: Historic downtown (1 mile), museum (2 miles), parks and trails (0.5 miles), restaurants and entertainment. Front desk has maps and recommendations.",
+    "category": "local_attractions"
+  },
+  {
+    "id": "faq_010",
+    "question": "Can I request a late check-out?",
+    "answer": "Yes, subject to availability. Standard late check-out until 2:00 PM (free). Extended options (4:00 PM or 6:00 PM) may have fees. Contact front desk 24 hours in advance.",
+    "category": "late_checkout"
+  },
+  {
+    "id": "faq_011",
+    "question": "How do I connect to the smart TV?",
+    "answer": "Use remote to access input/source menu. Connect streaming devices via HDMI ports (side or back of TV). Contact front desk for assistance.",
+    "category": "smart_tv_connection"
+  },
+  {
+    "id": "faq_012",
+    "question": "What are your cancellation policies?",
+    "answer": "Cancellations made 48 hours or more before check-in: full refund. Cancellations 24–48 hours before: 50% refund. Less than 24 hours or no-show: no refund. To cancel a reservation, please contact our customer support.",
+    "category": "cancellation_policy"
+  }
+]
